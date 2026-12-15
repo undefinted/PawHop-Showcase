@@ -3,9 +3,12 @@
   const frog = $('.milky'), sprite = $('.milky .sprite'), note = $('.bubble');
   const player = $('#screening'), cover = $('.playCover'), tracks = all('.track');
   const clips = {
-    milky: '在上方草地连点奶蛙的肚子三下试试。Windows 版在「我的伙伴 → 奶蛙」里。',
-    desk: '右键打开月光小屋，切换「原地陪伴」「跟随切换」或「自由串门」。片中为窗口移动示意。',
-    photo: '用手机或电脑打开照片工坊，把导出的 .pawpet 文件拖进 Windows 版。一张照片做的是圆形相框。'
+    "desk": "右键打开「月光小屋」可切换活动范围。片中的窗口移动为示意动画。",
+    "photo": "网页导出的 .pawpet 文件可以拖进 Windows 版的「我的伙伴」。",
+    "shape": "全身侧照能辅助估算体型。「添加」里的工坊还可以从视频中挑帧做动作。",
+    "voice": "在「大小与声音 → 专属声音」里试听并保存片段。从视频提取声音需要 FFmpeg。",
+    "journal": "「追星星」每局 15 秒。专注计时期间会暂停串门和发声。",
+    "milky": "下方草地上的奶蛙也能互动。连点三下肚子就能听见 Windows 版的笑声。"
   };
   const audio = new Audio('media/Laugh.wav');
   audio.preload = 'auto';
@@ -16,7 +19,7 @@
     sheet.src = 'media/milky-' + name + '.webp?v=3';
   }
   let tick = 0, reactTimer = 0, resetTimer = 0, count = 0, previous = -Infinity;
-  const normal = '试试戳奶蛙的肚子 × 3';
+  const normal = '点一下听声音';
   function resetPose() {
     cancelAnimationFrame(tick);
     clearTimeout(reactTimer);
@@ -106,7 +109,7 @@
   });
   player.addEventListener('ended', () => {cover.hidden = false;});
   cover.onclick = play;
-  let current = 'milky';
+  let current = 'desk';
   function selectVideo(id, autoplay) {
     const active = tracks.find(b => b.dataset.clip === id);
     if (!active) return;
@@ -131,7 +134,8 @@
   }
   function route() {
     const k = location.hash.slice(1);
-    if (Object.hasOwn(clips,k)) selectVideo(k,false);
+    if (k==='demos') selectVideo('desk',false);
+    else if (Object.hasOwn(clips,k)) selectVideo(k,false);
     else if (k) player.pause();
   }
   tracks.forEach(b => b.addEventListener('click', () => {
