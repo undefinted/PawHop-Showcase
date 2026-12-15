@@ -8,12 +8,12 @@
     photo: '用手机或电脑打开照片工坊，把导出的 .pawpet 文件拖进 Windows 版。一张照片做的是圆形相框。'
   };
   const audio = new Audio('media/Laugh.wav');
-  audio.preload = 'none';
+  audio.preload = 'auto';
   audio.volume = .76;
   const sheets = {};
   for (const name of ['touch', 'laugh']) {
     const sheet = sheets[name] = new Image();
-    sheet.src = 'media/milky-' + name + '.webp';
+    sheet.src = 'media/milky-' + name + '.webp?v=3';
   }
   let tick = 0, reactTimer = 0, resetTimer = 0, count = 0, previous = -Infinity;
   const normal = '试试戳奶蛙的肚子 × 3';
@@ -61,7 +61,8 @@
       if (!audio.ended) tick = requestAnimationFrame(frame);
     }
     frame();
-    audio.play().catch(() => {
+    audio.play().catch(error => {
+      if (error.name === 'AbortError') return;
       stopFrog();
       note.textContent = '到下方视频听笑声 ↓';
     });

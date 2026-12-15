@@ -1,4 +1,6 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PawHop 月光小屋 · 桌面宠物</title><meta name="description" content="点三下奶蛙的肚子，听听它怎么笑。看桌宠实机演示，挑选 24 款猫狗伙伴，或用一张照片制作 Windows 桌宠。"><link rel="icon" href="media/breed1.webp"><link rel="stylesheet" href="style.css?v=milky2">
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PawHop 月光小屋 · 桌面宠物</title><meta name="description" content="点三下奶蛙的肚子，听听它怎么笑。看桌宠实机演示，挑选 24 款猫狗伙伴，或用一张照片制作 Windows 桌宠。"><link rel="preload" as="image" href="media/milky-laugh.webp?v=3" fetchpriority="high">
+<link rel="preload" as="image" href="media/milky-touch.webp?v=3">
+<link rel="icon" href="media/breed1.webp"><link rel="stylesheet" href="style.css?v=milky2">
 <body><svg width="0" height="0" style="position:absolute"><defs><symbol id="paw" viewBox="0 0 50 50"><g fill="currentColor"><ellipse cx="17" cy="10" rx="6" ry="8"/><ellipse cx="33" cy="10" rx="6" ry="8"/><ellipse cx="7" cy="23" rx="5.6" ry="7" transform="rotate(-22 7 23)"/><ellipse cx="43" cy="23" rx="5.6" ry="7" transform="rotate(22 43 23)"/><path d="M25 21C17 21 5 34 9 42S21 44 25 44 37 50 41 42 33 21 25 21"/></g></symbol></defs></svg>
 <header><nav class="wrap"><a class="logo" href="#home"><svg><use href="#paw"/></svg>PawHop</a><div><a href="#milky">奶蛙剧场</a><a href="#pets">伙伴图鉴</a><a href="#lab">照片工坊</a><a href="#life">月光小屋</a></div><a class="pill" href="#versions">版本指南 ↘</a></nav></header>
 <main id="home"><section class="hero wrap">
@@ -34,7 +36,7 @@
         <img src="media/home-still.png" alt=""><span><b>小猫串门</b><em>拖动、缩放、跳上窗口</em></span><time datetime="PT17.52S">0:18</time>
       </button>
       <button class="track" data-clip="photo" aria-current="false" aria-controls="screening">
-        <img src="media/home-cat.jpg" alt=""><span><b>照片变桌宠</b><em>选照片、起名字、导入</em></span><time datetime="PT20.96S">0:21</time>
+        <img loading="lazy" src="media/home-cat.jpg" alt=""><span><b>照片变桌宠</b><em>选照片、起名字、导入</em></span><time datetime="PT20.96S">0:21</time>
       </button>
     </div>
   </div>
@@ -48,7 +50,7 @@
 <div class="shelf"></div><div class="row"><p id="choice" aria-live="polite">点选卡片，可以给伙伴取名。</p><div class="arrows"><button aria-label="上一组">←</button><button aria-label="下一组">→</button></div></div></section>
 <section id="lab"><div class="wrap block"><small>02　/　PET STUDIO</small><h2>换成我家的！</h2>
 <div class="story"><div class="pair">
-<a href="media/home-cat.jpg" target="_blank" rel="noopener" aria-label="在新窗口查看我家猫的完整原照"><img src="media/home-cat.jpg" alt="穿着粉色背心的黑白猫抬头望向镜头" width="1280" height="1706"><span>原照 ↗</span></a>
+<a href="media/home-cat.jpg" target="_blank" rel="noopener" aria-label="在新窗口查看我家猫的完整原照"><img loading="lazy" src="media/home-cat.jpg" alt="穿着粉色背心的黑白猫抬头望向镜头" width="1280" height="1706"><span>原照 ↗</span></a>
 <div class="wave"><img id="homePet" src="media/home-still.png" alt="同一只黑白猫的定制桌宠，抬起白爪打招呼"><span>桌宠</span></div>
 <b aria-hidden="true">→</b></div>
 <div class="caption"><small>我家猫的桌宠日记　/　01</small><h3>还是那双白手套。</h3><p>穿着粉背心，一路跟到柜子旁边。现在它住进了电脑，抬起小白爪跟我打招呼。</p><p>这是用多张照片定制的 3D 伙伴。左边是其中一张原照，右边是桌面版的实际动作。</p></div></div>
@@ -61,4 +63,4 @@
 <div class="screen"><img src="media/dashboard.png" loading="lazy" alt="Windows 月光小屋实机界面"></div></div></section>
 <section id="versions"><div class="wrap block"><small>04　/　BUILDS</small><h2>版本指南</h2><div class="split"><article><b>Windows　0.22.2</b><p>内测版 · Windows 10 / 11</p>奶蛙、24 款猫狗、窗口互动、声音库和手记。安装版和免安装版均可导入本页制作的伙伴包。提取视频音频需要 FFmpeg。</article><article><b>Android　0.1 Alpha</b><p>实验版 · Android 8.0 起</p>2D 猫狗、改名、拖动与缩放。需要悬浮窗权限，尚未完成真机验证，不支持伙伴包或云同步。</article></div><p>本站开放在线体验，客户端暂未开放公开下载。</p><a class="pill" href="#lab">返回照片工坊 ↑</a></div></section>
 </main><footer class="wrap row"><b>© PawHop · 月光小屋</b><div><a href="https://freesound.org/people/TRP/sounds/571216/">猫声 TRP</a> · <a href="https://freesound.org/people/qubodup/sounds/813120/">犬声 qubodup</a> / CC0　·　奶蛙笑声：Windows 版音轨</div><button id="motion">暂停动画</button></footer>
-<script src="app.js?v=milky2"></script><script src="cinema.js?v=milky2"></script></body></html>
+<script src="app.js?v=milky2"></script><script src="cinema.js?v=milky3"></script></body></html>
