@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PawHop 月光小屋 · 桌面宠物</title><meta name="description" content="摸摸橘猫，听听柯基，挑选 24 款猫狗伙伴，或用一张照片制作 Windows 桌宠。"><link rel="icon" href="media/breed1.webp"><link rel="stylesheet" href="style.css">
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PawHop 月光小屋 · 桌面宠物</title><meta name="description" content="摸摸橘猫，听听柯基，挑选 24 款猫狗伙伴，或用一张照片制作 Windows 桌宠。"><link rel="icon" href="media/breed1.webp"><link rel="stylesheet" href="style.css?v=cat1">
 <body><svg width="0" height="0" style="position:absolute"><defs><symbol id="paw" viewBox="0 0 50 50"><g fill="currentColor"><ellipse cx="17" cy="10" rx="6" ry="8"/><ellipse cx="33" cy="10" rx="6" ry="8"/><ellipse cx="7" cy="23" rx="5.6" ry="7" transform="rotate(-22 7 23)"/><ellipse cx="43" cy="23" rx="5.6" ry="7" transform="rotate(22 43 23)"/><path d="M25 21C17 21 5 34 9 42S21 44 25 44 37 50 41 42 33 21 25 21"/></g></symbol></defs></svg>
 <header><nav class="wrap"><a class="logo" href="#home"><svg><use href="#paw"/></svg>PawHop</a><div><a href="#pets">伙伴图鉴</a><a href="#lab">照片工坊</a><a href="#life">月光小屋</a></div><a class="pill" href="#versions">版本指南 ↘</a></nav></header>
 <main id="home"><section class="hero wrap">
@@ -15,8 +15,14 @@
 <div class="tape"><div></div></div>
 <section id="pets" class="wrap block"><small>01　/　THE ROSTER</small><div class="row"><h2>24 个小家伙</h2><div class="tabs"><button class="on">全部</button><button>猫咪</button><button>狗狗</button></div></div>
 <div class="shelf"></div><div class="row"><p id="choice" aria-live="polite">点选卡片，可以给伙伴取名。</p><div class="arrows"><button aria-label="上一组">←</button><button aria-label="下一组">→</button></div></div></section>
-<section id="lab"><div class="wrap block split"><div><small>02　/　PET STUDIO</small><h2>换成我家的！</h2><p>选一张照片，拉近一点，拖动调整位置。也可以直接使用图鉴里的伙伴。</p><div class="form"><label>伙伴名字<input id="nickname" maxlength="14" value="橘子"></label><button id="pick">选择照片 ＋</button><input type="file" accept="image/png,image/jpeg,image/webp" hidden id="upload"></div><label class="zoom" hidden>缩放 <input type="range" min="100" max="250" value="100" id="scale"></label><button id="save" class="pill primary">导出伙伴包 ↓</button> <button class="reset">恢复模型</button><p id="notice" role="status">图片仅在本机处理。将 .pawpet 文件拖入 Windows 版，即可导入。</p></div>
-<div class="card"><div class="row"><b>PAWHOP</b><span id="num">NO. 02</span></div><canvas width="320" height="320" aria-label="伙伴预览"></canvas><h3>橘子</h3><div id="type">橘猫 · 3D 模板</div></div></div></section>
+<section id="lab"><div class="wrap block"><small>02　/　PET STUDIO</small><h2>换成我家的！</h2>
+<div class="story"><div class="pair">
+<a href="media/home-cat.jpg" target="_blank" rel="noopener" aria-label="在新窗口查看我家猫的完整原照"><img src="media/home-cat.jpg" alt="穿着粉色背心的黑白猫抬头望向镜头" width="1280" height="1706"><span>原照 ↗</span></a>
+<div class="wave"><img id="homePet" src="media/home-still.png" alt="同一只黑白猫的定制桌宠，抬起白爪打招呼"><span>桌宠</span></div>
+<b aria-hidden="true">→</b></div>
+<div class="caption"><small>我家猫的桌宠日记　/　01</small><h3>还是那双白手套。</h3><p>穿着粉背心，一路跟到柜子旁边。现在它住进了电脑，抬起小白爪跟我打招呼。</p><p>这是用多张照片定制的 3D 伙伴。左边是其中一张原照，右边是桌面版的实际动作。</p></div></div>
+<div class="split creator"><div><h3>试试你的照片</h3><p>单张照片可做成圆形相框伙伴，拖动调整位置。想要 3D 伙伴，可以从图鉴选择现成模型。</p><div class="form"><label>伙伴名字<input id="nickname" maxlength="14" value="橘子"></label><button id="pick">选择照片 ＋</button><input type="file" accept="image/png,image/jpeg,image/webp" hidden id="upload"></div><label class="zoom" hidden>缩放 <input type="range" min="100" max="250" value="100" id="scale"></label><button id="save" class="pill primary">导出伙伴包 ↓</button> <button class="reset">恢复模型</button><p id="notice" role="status">图片仅在本机处理。将 .pawpet 文件拖入 Windows 版，即可导入。</p></div>
+<div class="card"><div class="row"><b>PAWHOP</b><span id="num">NO. 02</span></div><canvas width="320" height="320" aria-label="伙伴预览"></canvas><h3>橘子</h3><div id="type">橘猫 · 3D 模板</div></div></div></div></section>
 <section class="wrap block" id="life"><small>03　/　ON YOUR DESK</small><h2>窗口之间，留个小窝。</h2><div class="split"><div class="tools">
 <button class="on">01　窗口漫游</button><p>原地陪伴、跟随切换、自由串门。右键打开小屋，可以喂食、散步、追星星。</p>
 <button>02　动作与声音</button><p>调大小、试听叫声，或从自己的视频里截取声音。奶蛙还有三档笑声，连戳三次肚子就会捧腹大笑。</p>
@@ -24,4 +30,6 @@
 <div class="screen"><img src="media/dashboard.png" loading="lazy" alt="Windows 月光小屋实机界面"></div></div></section>
 <section id="versions"><div class="wrap block"><small>04　/　BUILDS</small><h2>版本指南</h2><div class="split"><article><b>Windows　0.22.2</b><p>内测版 · Windows 10 / 11</p>3D 桌宠、窗口互动、声音库和手记。安装版和免安装版均可导入本页制作的伙伴包。提取视频音频需要 FFmpeg。</article><article><b>Android　0.1 Alpha</b><p>实验版 · Android 8.0 起</p>2D 猫狗、改名、拖动与缩放。需要悬浮窗权限，尚未完成真机验证，不支持伙伴包或云同步。</article></div><p>本站开放在线体验，客户端暂未开放公开下载。</p><a class="pill" href="#lab">返回照片工坊 ↑</a></div></section>
 </main><footer class="wrap row"><b>© PawHop · 月光小屋</b><div><a href="https://freesound.org/people/TRP/sounds/571216/">猫声 TRP</a> · <a href="https://freesound.org/people/qubodup/sounds/813120/">犬声 qubodup</a> / CC0</div><button id="motion">暂停动画</button></footer>
-<script src="app.js"></script></body></html>
+<script src="app.js?v=cat1"></script></body></html>
+
+
