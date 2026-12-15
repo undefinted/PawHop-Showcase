@@ -1,9 +1,10 @@
 <h1 align="center">PawHop 月光小屋</h1>
 
 <p align="center">
-  <a href="https://undefinted.github.io/PawHop-Showcase/">项目主页</a>　·　
-  <a href="https://undefinted.github.io/PawHop-Showcase/#demos">功能演示</a>　·　
-  <a href="https://undefinted.github.io/PawHop-Showcase/#pets">伙伴图鉴</a>　·　
+  <a href="https://undefinted.github.io/PawHop-Showcase/">项目主页</a>　·
+  <a href="https://undefinted.github.io/PawHop-Showcase/#versions"><b>下载 Windows 版</b></a>　·
+  <a href="https://undefinted.github.io/PawHop-Showcase/#demos">功能演示</a>　·
+  <a href="https://undefinted.github.io/PawHop-Showcase/#pets">伙伴图鉴</a>　·
   <a href="https://undefinted.github.io/PawHop-Showcase/#lab">照片工坊</a>
 </p>
 
@@ -14,6 +15,21 @@
 左边是我家猫穿着粉背心站在柜子旁边的[原照](https://undefinted.github.io/PawHop-Showcase/media/home-cat.jpg)。右边是我照着好几张照片定制的 3D 桌宠。它抬起爪子时能看见那几颗白脚趾。下巴那撮白毛也在。
 
 平时我把它放在任务栏旁边。切换窗口时它会跟过来。写东西的时候我就让它留在原地。
+
+## 安装 PawHop
+
+适用于 Windows 10 / 11 和 .NET Framework 4.8。两个版本任选其一。桌宠和模型都在包里。
+
+| 下载 | 第一次运行 |
+| --- | --- |
+| [安装版 · EXE · 78.4 MB](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.22.2/PawHop-Setup-0.22.2.exe) | 双击安装程序。选好目录和快捷方式后点「安装」。保留「启动 PawHop」再点「完成」。 |
+| [免安装版 · ZIP · 76.4 MB](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.22.2/PawHop-Windows-0.22.2.zip) | 右键选「全部解压」。双击解压目录中的 PawHop.exe。 |
+
+打开「猫咪」或「狗狗」后选择品种。填好名字并点「放到桌面」。桌宠的右键菜单里可以换伙伴。奶蛙单独在「奶蛙」页。
+
+[发布说明](https://github.com/undefinted/PawHop-Showcase/releases/tag/v0.22.2) · [SHA-256 校验值](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.22.2/SHA256SUMS.txt) · [安装与卸载说明](https://undefinted.github.io/PawHop-Showcase/#versions)
+
+当前为公开体验版。安装包和程序未签名。请核对来源与文件校验值，若系统拦截请先停止。已有旧版请从托盘退出并备份个人档案。
 
 ## 功能演示
 
@@ -62,10 +78,10 @@ Windows 版「我的伙伴 → 添加 → 打开工坊」还接受照片集和�
 | 平台 | 版本 | 体验范围 |
 | --- | --- | --- |
 | 浏览器 | [在线体验](https://undefinted.github.io/PawHop-Showcase/) | 电脑和手机都能看演示、与伙伴互动、导出猫狗模板或照片伙伴包 |
-| Windows 10 / 11 | 0.22.2 内测 | 3D 猫狗、奶蛙、窗口互动、体型编辑、声音库、小游戏和手记。可导入 .pawpet |
+| Windows 10 / 11 | [0.22.2 下载](https://undefinted.github.io/PawHop-Showcase/#versions) | 3D 猫狗、奶蛙、窗口互动、体型编辑、声音库、小游戏和手记。可导入 .pawpet |
 | Android 8.0+ | 0.1 Alpha | 2D 猫狗、改名、缩放、悬浮拖动和弹跳。需悬浮窗权限。尚待真机验证，暂不支持伙伴包 |
 
-客户端暂未公开下载。各端不支持云同步。
+Windows 版已开放下载。Android 客户端仍在测试。各端不支持云同步。
 
 ## 展示站开发
 
