@@ -190,3 +190,25 @@ nav .get,.download-card .get{
  .track{grid-column:span 2}
  .track:nth-child(4),.track:nth-child(5){grid-column:span 3}
 }
+
+/* 开发手记 */
+#dev-notes{padding-block:clamp(48px,6vw,82px);border-bottom:1px solid #18204533}
+.journal-paper{
+  position:relative;margin-inline:auto;max-width:806px;
+  padding:clamp(27px,4vw,44px) clamp(21px,5vw,55px);
+  background:#fff5c9;border:var(--border);border-radius:16px;box-shadow:4px 5px var(--ink)
+}
+.journal-paper::before{
+  content:"";position:absolute;top:-12px;left:50%;width:105px;height:25px;
+  transform:translateX(-50%) rotate(-4deg);
+  background:repeating-linear-gradient(55deg,#bab5f4ce 0 9px,#cfcafadd 9px 18px);
+  clip-path:polygon(0 0,100% 0,97% 28%,100% 56%,97% 80%,100% 100%,0 100%,3% 71%,0 46%,3% 21%)
+}
+.entry-line{display:flex;align-items:center;gap:9px;color:var(--blue);font-size:16px}
+.entry-line svg{transform:rotate(-14deg)}
+.entry-line::after{content:"";flex:1;border-top:1px dashed #18204552;margin-inline:5px}
+.entry-line time{order:1;font:600 14px Consolas,monospace;color:#505573}
+.journal-paper h2{font-size:clamp(22px,3vw,33px);margin:20px 0 12px;letter-spacing:-.02em;line-height:1.4}
+.journal-paper p{margin:0;max-width:none;font-size:clamp(16px,1.4vw,18px);line-height:1.9;color:#333858}
+.journal-paper p>span{display:block;text-wrap:balance}
+.journal-paper span span{white-space:nowrap}

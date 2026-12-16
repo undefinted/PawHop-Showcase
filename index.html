@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PawHop 月光小屋 · 桌面宠物</title><meta name="description" content="PawHop 月光小屋现已开放 Windows 版下载。看看我家黑白猫的原照和定制桌宠，在线试做照片相框，或观看窗口漫游、体型调整、声音和手账演示。">
 <link rel="preload" as="image" href="media/home-cat.jpg" fetchpriority="high">
-<link rel="icon" href="media/breed1.webp"><link rel="stylesheet" href="style.css?v=0251">
+<link rel="icon" href="media/breed1.webp"><link rel="stylesheet" href="style.css?v=0251-note">
 <body><svg width="0" height="0" style="position:absolute"><defs><symbol id="paw" viewBox="0 0 50 50"><g fill="currentColor"><ellipse cx="17" cy="10" rx="6" ry="8"/><ellipse cx="33" cy="10" rx="6" ry="8"/><ellipse cx="7" cy="23" rx="5.6" ry="7" transform="rotate(-22 7 23)"/><ellipse cx="43" cy="23" rx="5.6" ry="7" transform="rotate(22 43 23)"/><path d="M25 21C17 21 5 34 9 42S21 44 25 44 37 50 41 42 33 21 25 21"/></g></symbol></defs></svg>
 <header><nav class="wrap"><a class="logo" href="#home"><svg><use href="#paw"/></svg>PawHop</a><div><a href="#demos">功能演示</a><a href="#pets">伙伴图鉴</a><a href="#lab">照片工坊</a><a href="#life">月光小屋</a></div><a class="get" href="#versions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 Windows 版</a></nav></header>
 <main id="home">
@@ -113,8 +113,8 @@
     <div class="answer">选「猫咪」或「狗狗」后点击品种卡片。输入名字再点「放到桌面」。在「我的伙伴」里用滚轮翻页，或者拖动右侧的金色滑块。按住桌宠可以拖动，滚轮调整大小。右键可打开「我的伙伴」换一只。
     <p>想加自己的照片？在<a href="#lab">照片工坊</a>导出 .pawpet 文件后拖进「我的伙伴」。单张照片生成的是相框。</p></div>
   </details>
-  <details><summary>以前用的角色怎么不见了？</summary>
-  <div class="answer">有个角色还没确认能不能随软件一起发布，所以这次只保留了猫和狗。如果你上次选的是那个角色，更新后会先看到橘子。你自己导入的伙伴还在「我的伙伴」里。</div></details>
+  <details><summary>更新后怎么变成橘子了？</summary>
+  <div class="answer">如果上次选的角色不在新版里，启动时就会先看到橘子。自己导入的伙伴还在「我的伙伴」里。想知道这次为什么少了一个角色，可以看看下面的<a href="#dev-notes">开发手记</a>。</div></details>
   <details><summary>要另外装什么？安卓手机可以用吗？</summary>
   <div class="answer">Windows 需要 .NET Framework 4.8。启动不需要 Blender、Python 或独立显卡。使用「专属声音」导入本机素材才需要另装 FFmpeg 并加入 PATH。
   <p>手机浏览器能试做照片包。安卓客户端还在测试，暂未开放下载。请在 Windows 电脑上打开上方安装包。</p></div></details>
@@ -123,5 +123,16 @@
   <code class="hash">安装版<br>6403c5fe81868f602456f61feb9fee356e7bd12497debd65f2890e04163af5cb<br>免安装版<br>b34c135901ce8399448356856419d8ee11d4fc07d9342b27efe9630b1f87d1e8</code>
   从托盘退出旧版再更新。建议先备份 <code>%LOCALAPPDATA%\PawHopPreview</code>。安装版可从 Windows 应用列表中卸载，免安装版退出后可删掉解压目录。个人档案会单独保留。</div></details>
 </div></section>
+<section id="dev-notes" class="wrap" aria-labelledby="entry-title" tabindex="-1">
+  <div class="journal-paper">
+    <div class="entry-line">
+      <svg aria-hidden="true" width="22" height="22"><use href="#paw"/></svg>
+      <b>开发手记</b>
+      <time datetime="2026-12-16">2026.12.16</time>
+    </div>
+    <h2 id="entry-title">之前的奶蛙去哪儿了？</h2>
+    <p><span>之前还给自己做了一只奶蛙桌宠，<span>连捧腹大笑</span>的动作和声音都折腾了好久。</span><span>最近看到相关的版权争议，<span>想了想还是</span>先留在自己电脑上玩吧。</span><span>等以后确认了授权，再考虑放出来。</span></p>
+  </div>
+</section>
 </main><footer class="wrap row"><b>© PawHop · 月光小屋</b><div><a href="https://freesound.org/people/TRP/sounds/571216/">猫声 TRP</a> · <a href="https://freesound.org/people/qubodup/sounds/813120/">犬声 qubodup</a> / CC0</div><button id="motion">暂停动画</button></footer>
 <script src="app.js?v=0251"></script><script src="cinema.js?v=0251"></script></body></html>
