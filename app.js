@@ -6,10 +6,10 @@ function actors(){document.getElementById('homePet').src=still?'media/home-still
  all('.actor').forEach((btn,k)=>{let i=[[5,1],[4,0]][pair][k];btn.firstChild.src=still?src(i):'media/p'+i+'.webp';btn.firstChild.alt=names[i];btn.setAttribute('aria-label','轻点'+names[i]+'试听叫声')});
 }
 actors();$('#motion').onclick=()=>{still=!still;actors()};
-$('.badge').onclick=()=>{pair=1-pair;actors();$('.bubble').textContent=pair?'奶牛猫 · 奶蛙 · 萨摩耶':'橘猫 · 奶蛙 · 柯基'};
+$('.badge').onclick=()=>{pair=1-pair;actors();$('.bubble').textContent=pair?'奶牛猫 · 萨摩耶':'橘猫 · 柯基'};
 let playing;all('.actor').forEach((b,k)=>b.onclick=()=>{if(playing)playing.pause();playing=new Audio('media/'+(k?'hello':'bark2')+'.wav');playing.volume=.5;playing.play().catch(()=>{});$('.bubble').textContent=k?'喵～ 再摸一下！':'汪！出去走走？';if(!still)b.animate([{transform:'translateY(0)'},{transform:'translateY(-12%) rotate(-6deg)'},{transform:'translateY(0)'}],{duration:440,easing:'ease-out'})});
 for(let i=0;i<17;i++){let f=document.createElement('em');f.textContent=i%3?'✿':'✦';f.style.cssText='left:'+i*6+'%;bottom:'+(2+i*17%20)+'%;font-size:'+(13+i%4*4)+'px';$('.flowers').append(f)}
-$('.tape div').innerHTML=('<span>✦ 照片工坊 ✿ 24款猫狗 ✦ 窗口漫游 ✿ 专属声音 ✦ 奶蛙 ✿ 小游戏 ✦ 手账 ✿ 专注计时 </span>').repeat(6);
+$('.tape div').innerHTML=('<span>✦ 照片工坊 ✿ 24款猫狗 ✦ 窗口漫游 ✿ 专属声音 ✦ 小游戏 ✿ 手账 ✦ 专注计时 ✿ </span>').repeat(6);
 function roster(){
  shelf.replaceChildren();names.forEach((n,i)=>{if(filter&&(filter===1)!==isCat(i))return;let b=document.createElement('button');b.className='tile';b.dataset.id=i;b.innerHTML='<img loading="lazy" src="'+src(i)+'" alt="">'+n;b.onclick=()=>select(i);shelf.append(b)});mark();shelf.scrollLeft=0
 }
