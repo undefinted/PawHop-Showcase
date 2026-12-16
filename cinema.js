@@ -26,12 +26,12 @@
     if (current !== id) {
       player.pause();
       current = id;
-      player.poster = 'media/' + id + '.jpg';
-      player.src = 'media/' + id + '.mp4?v=0251';
+      player.poster = 'media/' + id + '.jpg?v=0252';
+      player.src = 'media/' + id + '.mp4?v=0252';
       player.load();
       cover.hidden = false;
     }
-    $('#fileDemo').href = 'media/' + id + '.mp4?v=0251';
+    $('#fileDemo').href = 'media/' + id + '.mp4?v=0252';
     $('#summary').textContent = clips[id];
     const name = active.querySelector('b').textContent;
     cover.setAttribute('aria-label','播放' + name);

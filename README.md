@@ -1,3 +1,4 @@
+<p align="center"><img src="media/pawhop-180.png" alt="白袜探窗" width="104" height="104"></p>
 <h1 align="center">PawHop 月光小屋</h1>
 
 <p align="center">
@@ -8,7 +9,7 @@
   <a href="https://undefinted.github.io/PawHop-Showcase/#lab">照片工坊</a>
 </p>
 
-<a href="https://undefinted.github.io/PawHop-Showcase/#desk"><img src="media/white-paws.gif" width="100%" alt="穿粉背心的黑白猫原照和它在桌面上抬爪的样子。点击看小猫串门演示。"></a>
+<a href="https://undefinted.github.io/PawHop-Showcase/#desk"><img src="media/white-paws.gif?v=0252" width="100%" alt="穿粉背心的黑白猫原照和它在桌面上抬爪的样子。点击看小猫串门演示。"></a>
 
 ## 我把家里的猫做成了桌宠
 
@@ -22,12 +23,12 @@
 
 | 下载 | 第一次运行 |
 | --- | --- |
-| [安装版 · EXE · 74.1 MB](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.25.1/PawHop-Setup-0.25.1.exe) | 双击安装程序。选好目录和快捷方式后点「安装」。保留「启动 PawHop」再点「完成」。 |
-| [免安装版 · ZIP · 73.1 MB](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.25.1/PawHop-Windows-0.25.1.zip) | 右键选「全部解压」。双击解压目录中的 PawHop.exe。 |
+| [安装版 · EXE · 74.2 MB](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.25.2/PawHop-Setup-0.25.2.exe) | 双击安装程序。选好目录和快捷方式后点「安装」。保留「启动 PawHop」再点「完成」。 |
+| [免安装版 · ZIP · 73.1 MB](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.25.2/PawHop-Windows-0.25.2.zip) | 右键选「全部解压」。双击解压目录中的 PawHop.exe。 |
 
 打开「猫咪」或「狗狗」后选择品种。填好名字并点「放到桌面」。桌宠的右键菜单里可以换伙伴。在「我的伙伴」里可以用滚轮翻页，也可以拖右边的金色滑块。
 
-[发布说明](https://github.com/undefinted/PawHop-Showcase/releases/tag/v0.25.1) · [SHA-256 校验值](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.25.1/SHA256SUMS.txt) · [安装与卸载说明](https://undefinted.github.io/PawHop-Showcase/#versions)
+[发布说明](https://github.com/undefinted/PawHop-Showcase/releases/tag/v0.25.2) · [SHA-256 校验值](https://github.com/undefinted/PawHop-Showcase/releases/download/v0.25.2/SHA256SUMS.txt) · [安装与卸载说明](https://undefinted.github.io/PawHop-Showcase/#versions)
 
 当前为公开体验版。安装包和程序未签名。请核对来源与文件校验值，若系统拦截请先停止。已有旧版请从托盘退出并备份个人档案。
 
@@ -35,14 +36,14 @@
 
 | 看视频 | 内容 | 直接打开 |
 | --- | --- | --- |
-| [小猫串门](https://undefinted.github.io/PawHop-Showcase/#desk) | 拖动桌宠、改名、调整大小和切换漫游模式。窗口移动为示意。 | [0:18 ▶](https://undefinted.github.io/PawHop-Showcase/media/desk.mp4) |
-| [照片相框](https://undefinted.github.io/PawHop-Showcase/#photo) | 从一张照片开始。演示裁剪、取名和导入 Windows 版。 | [0:21 ▶](https://undefinted.github.io/PawHop-Showcase/media/photo.mp4?v=0251) |
-| [体型和动作](https://undefinted.github.io/PawHop-Showcase/#shape) | 试着调短柯基的腿。后半段有侧照估算和视频选帧。 | [0:25 ▶](https://undefinted.github.io/PawHop-Showcase/media/shape.mp4?v=0251) |
-| [专属声音](https://undefinted.github.io/PawHop-Showcase/#voice) | 从一段视频截取叫声。听听「撒娇」和「打招呼」的区别。 | [0:18 ▶](https://undefinted.github.io/PawHop-Showcase/media/voice.mp4) |
-| [小屋日常](https://undefinted.github.io/PawHop-Showcase/#journal) | 追星星、换装拍照、画手账、每日计划和专注计时。 | [0:22 ▶](https://undefinted.github.io/PawHop-Showcase/media/journal.mp4) |
+| [小猫串门](https://undefinted.github.io/PawHop-Showcase/#desk) | 拖动桌宠、改名、调整大小和切换漫游模式。窗口移动为示意。 | [0:18 ▶](https://undefinted.github.io/PawHop-Showcase/media/desk.mp4?v=0252) |
+| [照片相框](https://undefinted.github.io/PawHop-Showcase/#photo) | 从一张照片开始。演示裁剪、取名和导入 Windows 版。 | [0:21 ▶](https://undefinted.github.io/PawHop-Showcase/media/photo.mp4?v=0252) |
+| [体型和动作](https://undefinted.github.io/PawHop-Showcase/#shape) | 试着调短柯基的腿。后半段有侧照估算和视频选帧。 | [0:25 ▶](https://undefinted.github.io/PawHop-Showcase/media/shape.mp4?v=0252) |
+| [专属声音](https://undefinted.github.io/PawHop-Showcase/#voice) | 从一段视频截取叫声。听听「撒娇」和「打招呼」的区别。 | [0:18 ▶](https://undefinted.github.io/PawHop-Showcase/media/voice.mp4?v=0252) |
+| [小屋日常](https://undefinted.github.io/PawHop-Showcase/#journal) | 追星星、换装拍照、画手账、每日计划和专注计时。 | [0:22 ▶](https://undefinted.github.io/PawHop-Showcase/media/journal.mp4?v=0252) |
 
 <table>
-<tr><td width="50%"><a href="https://undefinted.github.io/PawHop-Showcase/#desk"><img width="100%" src="media/desk.gif" alt="小猫跟随不同窗口"></a></td><td width="50%"><a href="https://undefinted.github.io/PawHop-Showcase/#photo"><img width="100%" src="media/photo.gif?v=0251" alt="用家猫原照制作照片相框"></a></td></tr>
+<tr><td width="50%"><a href="https://undefinted.github.io/PawHop-Showcase/#desk"><img width="100%" src="media/desk.gif?v=0252" alt="小猫跟随不同窗口"></a></td><td width="50%"><a href="https://undefinted.github.io/PawHop-Showcase/#photo"><img width="100%" src="media/photo.gif?v=0252" alt="用家猫原照制作照片相框"></a></td></tr>
 </table>
 
 ## 用自己的照片试试
@@ -75,10 +76,10 @@ Windows 版「我的伙伴 → 添加 → 打开工坊」还接受照片集和�
 | 平台 | 版本 | 体验范围 |
 | --- | --- | --- |
 | 浏览器 | [在线体验](https://undefinted.github.io/PawHop-Showcase/) | 电脑和手机都能看演示、与伙伴互动、导出猫狗模板或照片伙伴包 |
-| Windows 10 / 11 | [0.25.1 下载](https://undefinted.github.io/PawHop-Showcase/#versions) | 3D 猫狗、窗口互动、体型编辑、声音库、小游戏和手记。可导入 .pawpet |
+| Windows 10 / 11 | [0.25.2 下载](https://undefinted.github.io/PawHop-Showcase/#versions) | 3D 猫狗、窗口互动、体型编辑、声音库、小游戏和手记。可导入 .pawpet |
 | Android 8.0+ | 0.1 Alpha | 2D 猫狗、改名、缩放、悬浮拖动和弹跳。需悬浮窗权限。尚待真机验证，暂不支持伙伴包 |
 
-0.25.1 只内置猫和狗。旧版有个角色的分发授权还没确认，这次没打包它的模型、动画和声音。更新前请先退出托盘里的旧版，备份个人档案。
+0.25.2 只内置猫和狗。旧版有个角色的分发授权还没确认，这次没打包它的模型、动画和声音。更新前请先退出托盘里的旧版，备份个人档案。
 
 Android 客户端仍在测试。各端不支持云同步。
 

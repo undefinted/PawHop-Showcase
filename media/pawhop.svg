@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256">
+  <title>PawHop · 白袜探窗</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#FFCA48"/>
+  <path d="M1 41V16A15 15 0 0 1 16 1h32a15 15 0 0 1 15 15v5Q29 13 1 41Z" fill="#FFDD77"/>
+  <path d="M50 5q1.6 7.4 8 9-6.4 1.6-8 9-1.6-7.4-8-9 6.4-1.6 8-9Z" fill="#FFFDF0"/>
+  <path fill="#181932" d="M9 49Q10 39 24 36h15q10 0 13 13Z"/>
+  <g transform="rotate(-10 29 34)">
+    <path fill="#181932" d="M8.5 31 9 15Q9 9.5 13.5 12l11 8a35 35 0 0 1 11 0l10.5-7q4-2.5 4 2.5l.5 16Q54 40 47 45q-5 4-17 4T12 44Q5 39 8.5 31Z"/>
+    <path d="M13 24v-6l5.5 4ZM41.3 22.4 46 19v6Z" fill="#FF9982"/>
+    <g fill="#FFF1B4"><ellipse cx="20" cy="32.5" rx="5.1" ry="5.9"/><ellipse cx="39.5" cy="32.5" rx="5.1" ry="5.9"/></g>
+    <g fill="#181932"><ellipse cx="21.6" cy="31.8" rx="2.35" ry="3.7"/><ellipse cx="41.1" cy="31.8" rx="2.35" ry="3.7"/></g>
+    <path fill="#FFAD95" d="M28 36q-1 0-.3 1L29 38.5q.8.9 1.6 0L32 37q.7-1-.3-1Z"/>
+    <path d="M24.5 41.2Q28 43 30 40q2 3 5.5 1.2C35 47 25 47 24.5 41.2Z" fill="#FFFDF3"/>
+  </g>
+  <path d="M1 47h62v1a15 15 0 0 1-15 15H16A15 15 0 0 1 1 48Z" fill="#F28C46"/>
+  <path d="M1 47h62v1q0 1.5-.3 3H1.3Q1 49.5 1 48Z" fill="#FFE9A3"/>
+  <path fill="#181932" d="M8 49a8.5 9 0 1 1 17 0v1a8.5 8.5 0 0 1-17 0Zm30-1a8.5 8 0 0 1 17 0v.5a8.5 8 0 1 1-17 0Z"/>
+  <path fill="#FFFDF3" d="M11 49a5.5 6 0 1 1 11 0v1a5.5 5.5 0 0 1-11 0Zm30-1a5.5 5 0 0 1 11 0v.5a5.5 5 0 0 1-11 0Z"/>
+</svg>
